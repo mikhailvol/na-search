@@ -8,6 +8,7 @@
 :root {
     --bg--base--surface-inv: var(--gray--1000);
     --gray--1000: #1a1c1e;
+    --gray--100: #eff0f1;
     --gray--200: #e3e5e8;
     --gray--300: #d2d6da;
     --gray--400: #afb6c0;
