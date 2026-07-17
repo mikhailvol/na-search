@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Algolia search authorization -->
+  <meta name="algolia-site-verification" content="85B4DBE658F9C685" />
+  <title>NetActuate Search Modal — test</title>
+  <link rel="stylesheet" href="isolated.css">
+  <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
+  <style>
+    /* ---- test-only overrides (not part of isolated.css) ---- */
+    body { margin: 0; min-height: 100vh; font-family: "Inter", Arial, sans-serif;
+           background: #0f1115; }
+    /* force the modal open so it can be seen; original is display:none */
+    .search__wrap { display: flex !important; opacity: 1 !important; }
+    /* dim the backdrop behind the white search block */
+    .search__bg { background: rgba(0,0,0,.55); }
+  </style>
+</head>
+<body>
+  <div class="search__wrap" style="display: none; opacity: 0;">
+    <div data-w-id="c955c9bd-1d0c-cbac-5cbd-9b771a8eda6a" class="search__bg"></div>
+    <div class="search__block">
+      <div class="search__input-wrap w-form">
+        <form id="email-form-2" name="email-form-2" data-name="Email Form 2" method="get"
+          data-wf-page-id="68079f156771d94adbf74496" data-wf-element-id="c955c9bd-1d0c-cbac-5cbd-9b771a8eda6d"
+          data-wf-antispam-attached="1" aria-label="Email Form 2">
+          <div class="wf-antispam-hp-wrap"><label for="wf-hp-037d45e4ecf868">Leave this field empty</label><input
+              type="text" name="company_site" id="wf-hp-037d45e4ecf868" tabindex="-1" autocomplete="off" inputmode="text">
+          </div><input class="search__input-field w-input" maxlength="256" name="name" data-name="Name"
+            placeholder="Search across NetActuate pages" type="text" id="algolia-search-input"
+            style="font-size: 16px;"><input type="hidden" name="wf_ts_load" value="1784306435239"><input type="hidden"
+            name="wf_ts_submit">
+        </form>
+        <div class="w-form-done" tabindex="-1" role="region" aria-label="Email Form 2 success">
+          <div>Thank you! Your submission has been received!</div>
+        </div>
+        <div class="w-form-fail" tabindex="-1" role="region" aria-label="Email Form 2 failure">
+          <div>Oops! Something went wrong while submitting the form.</div>
+        </div>
+      </div>
+      <div class="search__body">
+        <div id="algolia-tabs" class="search__tabs is-hidden" hidden="" style="display: none;">
+          <div data-category="All" class="search__tab is-active">
+            <div>All</div>
+          </div>
+          <div data-category="Products" class="search__tab">
+            <div>Products</div>
+          </div>
+          <div data-category="Solutions" class="search__tab">
+            <div>Solutions</div>
+          </div>
+          <div data-category="Regions" class="search__tab">
+            <div>Regions</div>
+          </div>
+          <div data-category="Resources" class="search__tab">
+            <div>Resources</div>
+          </div>
+          <div data-category="Company" class="search__tab">
+            <div>Company</div>
+          </div>
+          <div data-category="FAQ" class="search__tab">
+            <div>FAQ</div>
+          </div>
+          <div data-category="Pages" class="search__tab">
+            <div>Pages</div>
+          </div>
+          <div data-category="Documentation" class="search__tab">
+            <div>Documentation</div>
+          </div>
+        </div>
+        <div class="search__results-wrap">
+          <div data-block="popular" class="search__result">
+            <div class="base-medium">Popular Links</div>
+            <div class="mt-16">
+              <div data-items="popular" class="search__result-items"><a href="https://netactuate.com/solutions/cdn"
+                  class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                          stroke-linejoin="round">
+                          <path
+                            d="M9.568 17.437a1.39 1.39 0 0 1-.964-1.034c-.053-.22-.158-.424-.305-.596s-.333-.307-.542-.393a1.44 1.44 0 0 0-.661-.105c-.226.018-.444.088-.637.206-1.286.783-2.758-.688-1.975-1.975.118-.193.188-.411.205-.636s-.019-.452-.105-.66-.221-.394-.393-.541-.376-.252-.595-.305c-1.463-.355-1.463-2.437 0-2.792.22-.053.424-.158.596-.305s.307-.333.393-.542.123-.435.105-.661-.088-.444-.206-.637c-.783-1.286.688-2.758 1.975-1.975.833.507 1.913.058 2.143-.888.355-1.463 2.437-1.463 2.792 0 .053.22.158.424.305.596s.333.307.542.393.435.123.661.105.444-.088.637-.206c1.286-.783 2.758.688 1.975 1.975-.118.193-.188.411-.205.636s.018.452.105.661.221.394.393.541.376.252.595.305c1.093.265 1.37 1.495.829 2.248">
+                          </path>
+                          <path
+                            d="M16.667 17.5l1.667-1.667-1.667-1.667m-2.5 0L12.5 15.833l1.667 1.667M7.5 10a2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5A2.5 2.5 0 0 0 10 7.5 2.5 2.5 0 0 0 7.5 10z">
+                          </path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">Content Delivery Networks</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Solutions</div>
+                  </div>
+                </a><a href="https://netactuate.com/solutions/dns-services"
+                  class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                          stroke-linejoin="round">
+                          <path
+                            d="M9.568 17.437a1.39 1.39 0 0 1-.964-1.034c-.053-.22-.158-.424-.305-.596s-.333-.307-.542-.393a1.44 1.44 0 0 0-.661-.105c-.226.018-.444.088-.637.206-1.286.783-2.758-.688-1.975-1.975.118-.193.188-.411.205-.636s-.019-.452-.105-.66-.221-.394-.393-.541-.376-.252-.595-.305c-1.463-.355-1.463-2.437 0-2.792.22-.053.424-.158.596-.305s.307-.333.393-.542.123-.435.105-.661-.088-.444-.206-.637c-.783-1.286.688-2.758 1.975-1.975.833.507 1.913.058 2.143-.888.355-1.463 2.437-1.463 2.792 0 .053.22.158.424.305.596s.333.307.542.393.435.123.661.105.444-.088.637-.206c1.286-.783 2.758.688 1.975 1.975-.118.193-.188.411-.205.636s.018.452.105.661.221.394.393.541.376.252.595.305c1.093.265 1.37 1.495.829 2.248">
+                          </path>
+                          <path
+                            d="M16.667 17.5l1.667-1.667-1.667-1.667m-2.5 0L12.5 15.833l1.667 1.667M7.5 10a2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5A2.5 2.5 0 0 0 10 7.5 2.5 2.5 0 0 0 7.5 10z">
+                          </path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">DNS Services</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Solutions</div>
+                  </div>
+                </a><a href="https://netactuate.com/products/cloud" class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none">
+                          <path
+                            d="M5 10h10a2.5 2.5 0 0 0 2.5-2.5V5.833a2.5 2.5 0 0 0-2.5-2.5H5a2.5 2.5 0 0 0-2.5 2.5V7.5A2.5 2.5 0 0 0 5 10zm0 0a2.5 2.5 0 0 0-2.5 2.5v1.667a2.5 2.5 0 0 0 2.5 2.5h5M5 10h8.75M15 16.667c-.442 0-.866-.176-1.178-.488s-.488-.736-.488-1.178.176-.866.488-1.178.736-.488 1.178-.488m0 3.333c.442 0 .866-.176 1.178-.488s.488-.736.488-1.178-.176-.866-.488-1.178-.736-.488-1.178-.488m0 3.333v1.25m0-4.583v-1.25m2.527 1.458l-1.083.625m-2.886 1.667l-1.083.625m0-2.917l1.083.625m2.886 1.667l1.083.625M5.833 6.667v.008m0 6.658v.008"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                          </path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">Cloud</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Products</div>
+                  </div>
+                </a><a href="https://netactuate.com/products/bgp-anycast" class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none">
+                          <path
+                            d="M5 10h10a2.5 2.5 0 0 0 2.5-2.5V5.833a2.5 2.5 0 0 0-2.5-2.5H5a2.5 2.5 0 0 0-2.5 2.5V7.5A2.5 2.5 0 0 0 5 10zm0 0a2.5 2.5 0 0 0-2.5 2.5v1.667a2.5 2.5 0 0 0 2.5 2.5h5M5 10h8.75M15 16.667c-.442 0-.866-.176-1.178-.488s-.488-.736-.488-1.178.176-.866.488-1.178.736-.488 1.178-.488m0 3.333c.442 0 .866-.176 1.178-.488s.488-.736.488-1.178-.176-.866-.488-1.178-.736-.488-1.178-.488m0 3.333v1.25m0-4.583v-1.25m2.527 1.458l-1.083.625m-2.886 1.667l-1.083.625m0-2.917l1.083.625m2.886 1.667l1.083.625M5.833 6.667v.008m0 6.658v.008"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                          </path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">BGP Anycast</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Products</div>
+                  </div>
+                </a><a href="https://netactuate.com/resources/news" class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none">
+                          <path
+                            d="M15.833 2.708c.345 0 .625.28.625.625v13.333c0 .345-.28.625-.625.625h-10A2.29 2.29 0 0 1 3.542 15V5a2.29 2.29 0 0 1 2.292-2.292h10zM4.792 15a1.04 1.04 0 0 0 1.042 1.042h9.375V3.958H5.833A1.04 1.04 0 0 0 4.792 5v10z"
+                            fill="currentColor"></path>
+                          <path
+                            d="M3.542 15a2.29 2.29 0 0 1 2.292-2.292h10c.345 0 .625.28.625.625s-.28.625-.625.625h-10A1.04 1.04 0 0 0 4.792 15c0 .345-.28.625-.625.625s-.625-.28-.625-.625zM12.5 6.042c.345 0 .625.28.625.625s-.28.625-.625.625h-5c-.345 0-.625-.28-.625-.625s.28-.625.625-.625h5z"
+                            fill="currentColor"></path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">News</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Resources</div>
+                  </div>
+                </a><a href="https://netactuate.com/resources/blog" class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
+                          fill="none">
+                          <path
+                            d="M15.833 2.708c.345 0 .625.28.625.625v13.333c0 .345-.28.625-.625.625h-10A2.29 2.29 0 0 1 3.542 15V5a2.29 2.29 0 0 1 2.292-2.292h10zM4.792 15a1.04 1.04 0 0 0 1.042 1.042h9.375V3.958H5.833A1.04 1.04 0 0 0 4.792 5v10z"
+                            fill="currentColor"></path>
+                          <path
+                            d="M3.542 15a2.29 2.29 0 0 1 2.292-2.292h10c.345 0 .625.28.625.625s-.28.625-.625.625h-10A1.04 1.04 0 0 0 4.792 15c0 .345-.28.625-.625.625s-.625-.28-.625-.625zM12.5 6.042c.345 0 .625.28.625.625s-.28.625-.625.625h-5c-.345 0-.625-.28-.625-.625s.28-.625.625-.625h5z"
+                            fill="currentColor"></path>
+                        </svg></div>
+                    </div>
+                    <div data-field="title" class="body-regular body-regular--truncate">Blog</div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Resources</div>
+                  </div>
+                </a></div>
+            </div>
+          </div>
+          <div data-block="empty" class="search__result is-hidden" hidden="" style="display: none;">
+            <div class="base-medium">No Results.</div>
+            <div class="mt-16">
+              <div class="base-medium">Try a different keyword.</div>
+            </div>
+          </div>
+          <div data-block="suggestions" class="search__result is-hidden" hidden="" style="display: none;">
+            <div class="base-medium">Top Results</div>
+            <div class="mt-16">
+              <div data-items="suggestions" class="search__result-items"><a data-template="item" href="#"
+                  class="search__result-item-wrap w-inline-block">
+                  <div class="search__result-item-left">
+                    <div class="search__result-ic-wrap">
+                      <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                          fill="none">
+                          <path
+                            d="M12.25 12a.25.25 0 1 0-.5 0 .25.25 0 1 0 .5 0zm1.5 0a1.75 1.75 0 1 1-3.5 0 1.75 1.75 0 1 1 3.5 0zM12 6.25a.75.75 0 1 1 0 1.5 4.25 4.25 0 0 0-3.926 2.624 4.25 4.25 0 0 0 5.553 5.553c.777-.322 1.441-.867 1.908-1.565A4.25 4.25 0 0 0 16.25 12a.75.75 0 1 1 1.5 0 5.75 5.75 0 0 1-9.816 4.066A5.75 5.75 0 0 1 12 6.25zM7.278 3.467a9.75 9.75 0 0 1 5.806-1.157.75.75 0 1 1-.167 1.491A8.25 8.25 0 0 0 4.563 8.42c-.742 1.541-.987 3.275-.7 4.961a8.25 8.25 0 0 0 15.352 2.614 8.25 8.25 0 0 0 .981-4.912.75.75 0 0 1 .662-.828.75.75 0 0 1 .828.662A9.75 9.75 0 0 1 5.1 18.891 9.75 9.75 0 0 1 7.277 3.466z"
+                            fill="currentColor"></path>
+                          <path
+                            d="M17.47 2.47a.75.75 0 0 1 1.28.53v2.25H21a.75.75 0 0 1 .53 1.28l-3 3a.75.75 0 0 1-.53.22h-2.689l-2.78 2.78a.75.75 0 0 1-1.061-1.06l2.78-2.78V6a.75.75 0 0 1 .22-.53l3-3zM15.75 6.31V8.25h1.939l1.5-1.5H18a.75.75 0 0 1-.75-.75V4.81l-1.5 1.5z"
+                            fill="currentColor"></path>
+                        </svg></div>
+                    </div>
+                    <div class="search__result-item-text">
+                      <div data-field="title" class="body-regular body-regular--truncate">Edge Inference for Real-Time
+                        Apps — Run inference apdsfssdscdcsdcdsc</div>
+                      <div data-field="subtext" class="search__result-item-sub">...anycast Routing for
+                        <strong>BGP</strong> Delivery — Optimize AI...</div>
+                    </div>
+                  </div>
+                  <div data-field="category" class="search__item-cat">
+                    <div>Products</div>
+                  </div>
+                </a></div>
+            </div>
+            <div class="search__pagination is-hidden">
+              <div data-category="All" class="search__pagination-num is-active">
+                <div>1</div>
+              </div>
+              <div data-category="All" class="search__pagination-num">
+                <div>2</div>
+              </div>
+              <div class="search__pagination-dots">...</div>
+              <div data-category="All" class="search__pagination-num">
+                <div>100</div>
+              </div>
+            </div>
+          </div>
+          <div id="algolia-groups" data-block="groups" class="search__result search__result--groups is-hidden" hidden=""
+            style="display: none;">
+            <div data-template="group" class="search__result">
+              <div class="search__result-text-wrap">
+                <div data-field="group-title" class="base-medium">Products</div><a data-action="view-all" href="#"
+                  class="search__result-link w-inline-block">
+                  <div>View All <span data-field="group-count" class="search__result-link-num">7</span></div>
+                  <div class="search__result-link-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                      fill="none">
+                      <path d="M6.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"></path>
+                    </svg></div>
+                </a>
+              </div>
+              <div class="mt-16">
+                <div data-items="group" class="search__result-items"><a href="#"
+                    class="search__result-item-wrap is-hidden w-inline-block">
+                    <div class="search__result-item-left">
+                      <div class="search__result-ic-wrap">
+                        <div class="search__result-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="none">
+                            <path
+                              d="M12.25 12a.25.25 0 1 0-.5 0 .25.25 0 1 0 .5 0zm1.5 0a1.75 1.75 0 1 1-3.5 0 1.75 1.75 0 1 1 3.5 0zM12 6.25a.75.75 0 1 1 0 1.5 4.25 4.25 0 0 0-3.926 2.624 4.25 4.25 0 0 0 5.553 5.553c.777-.322 1.441-.867 1.908-1.565A4.25 4.25 0 0 0 16.25 12a.75.75 0 1 1 1.5 0 5.75 5.75 0 0 1-9.816 4.066A5.75 5.75 0 0 1 12 6.25zM7.278 3.467a9.75 9.75 0 0 1 5.806-1.157.75.75 0 1 1-.167 1.491A8.25 8.25 0 0 0 4.563 8.42c-.742 1.541-.987 3.275-.7 4.961a8.25 8.25 0 0 0 15.352 2.614 8.25 8.25 0 0 0 .981-4.912.75.75 0 0 1 .662-.828.75.75 0 0 1 .828.662A9.75 9.75 0 0 1 5.1 18.891 9.75 9.75 0 0 1 7.277 3.466z"
+                              fill="currentColor"></path>
+                            <path
+                              d="M17.47 2.47a.75.75 0 0 1 1.28.53v2.25H21a.75.75 0 0 1 .53 1.28l-3 3a.75.75 0 0 1-.53.22h-2.689l-2.78 2.78a.75.75 0 0 1-1.061-1.06l2.78-2.78V6a.75.75 0 0 1 .22-.53l3-3zM15.75 6.31V8.25h1.939l1.5-1.5H18a.75.75 0 0 1-.75-.75V4.81l-1.5 1.5z"
+                              fill="currentColor"></path>
+                          </svg></div>
+                      </div>
+                      <div class="search__result-item-text">
+                        <div data-field="title" class="body-regular body-regular--truncate">Edge Inference for Real-Time
+                          Apps — Run inference apdsfssdscdcsdcdsc</div>
+                        <div data-field="subtext" class="search__result-item-sub">...anycast Routing for
+                          <strong>BGP</strong> Delivery — Optimize AI...</div>
+                      </div>
+                    </div>
+                  </a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="search__bottom">
+        <div btn-function="navigate" class="search__bottom-btn">
+          <div class="search__bottom-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M2.5 7.5l3.333-3.333m0 0L9.167 7.5M5.833 4.167v11.667M17.5 12.5l-3.333 3.333m0 0L10.833 12.5m3.333 3.333V4.167"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg></div>
+          <div class="search__bottom-text">Navigate</div>
+        </div>
+        <div btn-function="select" class="search__bottom-btn">
+          <div class="search__bottom-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3.333 5.834h9.583a3.75 3.75 0 0 1 3.75 3.75 3.75 3.75 0 0 1-3.75 3.75H5.833"></path>
+              <path d="M8.333 10.834l-2.5 2.5 2.5 2.5"></path>
+            </svg></div>
+          <div class="search__bottom-text">Select</div>
+        </div>
+        <div btn-function="clear" class="search__bottom-btn">
+          <div class="search__bottom-ic w-embed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 7" fill="none">
+              <path
+                d="M3.179 6.759c-.656 0-1.223-.136-1.7-.409A2.77 2.77 0 0 1 .384 5.182C.128 4.676 0 4.081 0 3.396c0-.673.128-1.264.384-1.773A2.9 2.9 0 0 1 1.466.431C1.929.144 2.473 0 3.098 0c.403 0 .784.065 1.142.196a2.58 2.58 0 0 1 .955.597c.278.27.497.614.656 1.031s.239.909.239 1.483v.473H.724V2.74h3.886a1.66 1.66 0 0 0-.192-.788c-.125-.233-.3-.416-.524-.55s-.48-.2-.776-.2c-.315 0-.592.077-.831.23s-.425.349-.558.597-.197.513-.2.805v.908c0 .381.07.707.209.98a1.49 1.49 0 0 0 .584.622c.25.142.543.213.878.213.224 0 .428-.031.609-.094s.339-.161.473-.286a1.19 1.19 0 0 0 .303-.464l1.44.162c-.091.381-.264.713-.52.997s-.577.5-.972.656-.847.23-1.355.23zm9.149-4.943l-1.406.153a1.13 1.13 0 0 0-.209-.401c-.097-.125-.227-.226-.392-.303s-.366-.115-.605-.115c-.321 0-.591.07-.81.209s-.322.32-.32.541c-.003.19.067.345.209.464s.384.217.716.294l1.117.239c.619.134 1.08.345 1.381.635s.457.669.46 1.138a1.78 1.78 0 0 1-.362 1.091c-.236.313-.564.557-.984.733s-.903.264-1.449.264c-.801 0-1.446-.168-1.935-.503a2.02 2.02 0 0 1-.874-1.411L8.369 4.7c.068.295.213.518.435.669s.51.226.865.226c.366 0 .661-.075.882-.226s.337-.337.337-.558a.58.58 0 0 0-.217-.464c-.142-.122-.364-.216-.665-.281l-1.116-.234c-.628-.131-1.092-.351-1.393-.661s-.45-.707-.447-1.185c-.003-.403.107-.753.328-1.048s.536-.528.933-.69S9.172 0 9.694 0c.767 0 1.371.163 1.811.49a2.06 2.06 0 0 1 .822 1.325zm4.028 4.943c-.653 0-1.214-.143-1.683-.43s-.825-.683-1.078-1.189-.375-1.094-.375-1.756.128-1.251.384-1.76A2.86 2.86 0 0 1 14.685.431C15.154.144 15.708 0 16.347 0c.531 0 1.001.098 1.41.294a2.41 2.41 0 0 1 .984.822c.244.352.383.764.418 1.236h-1.475a1.41 1.41 0 0 0-.426-.788c-.222-.213-.518-.32-.891-.32-.315 0-.592.085-.831.256s-.425.409-.558.724-.196.693-.196 1.134c0 .446.065.83.196 1.151s.314.564.55.737.518.256.84.256a1.4 1.4 0 0 0 .609-.128c.182-.088.334-.214.456-.379s.206-.365.251-.601h1.475a2.57 2.57 0 0 1-.409 1.232c-.236.355-.557.634-.963.835s-.884.298-1.432.298z"
+                fill="currentColor"></path>
+            </svg></div>
+          <div class="search__bottom-text">Clear/Exit</div>
+        </div>
+      </div>
+      <div data-w-id="c955c9bd-1d0c-cbac-5cbd-9b771a8edb1a" class="search__block-close-ic w-embed"><svg
+          xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 17" fill="none">
+          <g clip-path="url(#clip0_3705_7741)">
+            <path
+              d="M3.99996 1.4141L8.94971 6.36385L13.8995 1.4141L16.0208 3.53542L11.071 8.48517L16.0208 13.4349L13.8995 15.5562L8.94971 10.6065L3.99996 15.5562L1.87864 13.4349L6.82839 8.48517L1.87864 3.53542L3.99996 1.4141Z"
+              fill="currentColor"></path>
+          </g>
+          <defs>
+            <clipPath id="clip0_3705_7741">
+              <rect width="18" height="17" fill="currentColor"></rect>
+            </clipPath>
+          </defs>
+        </svg></div>
+    </div>
+    <div data-w-id="a3de5087-8c86-a424-f922-610e5b60933c" class="search--open-trigger"></div>
+    <div data-w-id="988ec056-23a0-6adb-9edd-11e7bec4ac3c" class="search--close-trigger"></div>
+  </div>
+
+  <!-- page search logic -->
+  <script src="js.js"></script>
+</body>
+</html>
