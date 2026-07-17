@@ -380,6 +380,9 @@ strong {
     color: var(--gray--800);
     font-size: 13px;
     }
+.search__result-item-wrap.is-selected {
+    background-color: var(--gray--100);
+    }
 @media screen and (max-width: 767px) {
 .search__wrap {
     padding-left: 16px;
